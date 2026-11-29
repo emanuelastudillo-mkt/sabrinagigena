@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T17:38:52.794Z",
+  "updatedAt": "2026-11-29T17:58:23.871Z",
   "rowCount": 4,
-  "contentHash": "1d66af6f66477a69be913b360b2f8b579fd2cb369957c74fe00e63e81b75edc5",
+  "contentHash": "5fdc94e219a1b7e91f7e37ed3c023f591c3d747525efcbf5b7b2b9736fa2bcc1",
   "rows": [
     {
       "ID": "S011",
@@ -18,8 +18,8 @@
       "Código Postal": "B2812",
       "Localidad": "Capilla del Señor",
       "Barrio / Zona": "Barrio \"La Boca\"",
-      "Latitud aproximada": "-34.289.076",
-      "Longitud aproximada": "-59.095.749",
+      "Latitud aproximada": "-34,289076",
+      "Longitud aproximada": "-59,095749",
       "Imagen principal": "https://drive.google.com/open?id=19IWfDbRJty4JjpVSmQddmBeOjy68fAHu&usp=drive_fs",
       "Destacada en web": "",
       "Orden de publicación": "",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-28T17:38:52.794Z",
+      "_archivedAt": "2026-11-29T17:58:23.871Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -73,8 +73,8 @@
       "Código Postal": "",
       "Localidad": "",
       "Barrio / Zona": "",
-      "Latitud aproximada": "-34.468.271",
-      "Longitud aproximada": "-58.785.790",
+      "Latitud aproximada": "-34,468271",
+      "Longitud aproximada": "-58,785790",
       "Imagen principal": "",
       "Destacada en web": "",
       "Orden de publicación": "",
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-28T17:38:52.794Z",
+      "_archivedAt": "2026-11-29T17:58:23.871Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -128,8 +128,8 @@
       "Código Postal": "",
       "Localidad": "",
       "Barrio / Zona": "",
-      "Latitud aproximada": "-34.403.252",
-      "Longitud aproximada": "-58.865.899",
+      "Latitud aproximada": "-34,403252",
+      "Longitud aproximada": "-58,865899",
       "Imagen principal": "",
       "Destacada en web": "",
       "Orden de publicación": "",
@@ -166,7 +166,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-28T17:38:52.794Z",
+      "_archivedAt": "2026-11-29T17:58:23.871Z",
       "_archiveReason": "Oculta"
     },
     {
