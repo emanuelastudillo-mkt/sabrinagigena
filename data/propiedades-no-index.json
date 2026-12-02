@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:42:48.246Z",
+  "updatedAt": "2026-12-02T07:02:54.797Z",
   "rowCount": 4,
-  "contentHash": "c486ca9b2622dbce2d5dddb63c98aeccf94dc8aee0a7a171ac554b3a912058ae",
+  "contentHash": "3f1ddab686e1a2880ba09b146278e2d0ece90848cb51d2671ea8f114cba5e460",
   "rows": [
     {
       "ID": "S011",
@@ -11,7 +11,7 @@
       "Tipo de propiedad": "Terreno",
       "Nombre": "Terreno Zona Urbana Capilla del Señor",
       "Precio USD": "55.000",
-      "Precio ARS": "90.600.000",
+      "Precio ARS": "90.900.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-30T22:42:48.246Z",
+      "_archivedAt": "2026-12-02T07:02:54.797Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-30T22:42:48.246Z",
+      "_archivedAt": "2026-12-02T07:02:54.797Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -166,7 +166,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-11-30T22:42:48.246Z",
+      "_archivedAt": "2026-12-02T07:02:54.797Z",
       "_archiveReason": "Oculta"
     },
     {
