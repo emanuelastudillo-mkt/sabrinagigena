@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:02:54.797Z",
+  "updatedAt": "2026-12-03T11:44:06.190Z",
   "rowCount": 4,
-  "contentHash": "3f1ddab686e1a2880ba09b146278e2d0ece90848cb51d2671ea8f114cba5e460",
+  "contentHash": "b2afc5b4af115f7f4d69982d55e05b82eeab31d94465ad95d45aaf7cb581f8e1",
   "rows": [
     {
       "ID": "S011",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-02T07:02:54.797Z",
+      "_archivedAt": "2026-12-03T11:44:06.190Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-02T07:02:54.797Z",
+      "_archivedAt": "2026-12-03T11:44:06.190Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -166,7 +166,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-02T07:02:54.797Z",
+      "_archivedAt": "2026-12-03T11:44:06.190Z",
       "_archiveReason": "Oculta"
     },
     {
