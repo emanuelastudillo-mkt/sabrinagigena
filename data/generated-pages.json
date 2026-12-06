@@ -1,6 +1,7 @@
 {
   "schemaVersion": 2,
   "files": [
+    "propiedades-no-index/casa-casco-urbano-s005/index.html",
     "propiedades-no-index/casa-parque-sakura-s014/index.html",
     "propiedades-no-index/lote-villa-rosa-s013/index.html",
     "propiedades-no-index/terreno-del-viso-s012/index.html",
@@ -21,7 +22,6 @@
     "propiedades/terreno-zona-urbana-capilla-del-senor-s011/index.html"
   ],
   "activeRoutes": [
-    "/propiedades/casa-casco-urbano-s005/",
     "/propiedades/casa-alpina-lagomarsino-s008/",
     "/propiedades/casa-santa-brigida-s001/",
     "/propiedades/loteo-la-loma-etapa-iii-s002/",
@@ -33,6 +33,7 @@
     "/propiedades/terreno-en-parada-robles-s010/"
   ],
   "archivedRoutes": [
+    "/propiedades-no-index/casa-casco-urbano-s005/",
     "/propiedades-no-index/terreno-zona-urbana-capilla-del-senor-s011/",
     "/propiedades-no-index/terreno-del-viso-s012/",
     "/propiedades-no-index/lote-villa-rosa-s013/",
