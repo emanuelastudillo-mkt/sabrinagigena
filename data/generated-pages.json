@@ -3,14 +3,15 @@
   "files": [
     "propiedades-no-index/casa-casco-urbano-s005/index.html",
     "propiedades-no-index/casa-parque-sakura-s014/index.html",
+    "propiedades-no-index/locales-comerciales-rio-lujan-s015/index.html",
     "propiedades-no-index/lote-villa-rosa-s013/index.html",
     "propiedades-no-index/terreno-del-viso-s012/index.html",
-    "propiedades-no-index/terreno-zona-urbana-capilla-del-senor-s011/index.html",
     "propiedades/casa-alpina-lagomarsino-s008/index.html",
     "propiedades/casa-casco-urbano-s005/index.html",
     "propiedades/casa-en-parada-robles-s006/index.html",
     "propiedades/casa-parque-sakura-s014/index.html",
     "propiedades/casa-santa-brigida-s001/index.html",
+    "propiedades/locales-comerciales-rio-lujan-s015/index.html",
     "propiedades/lote-villa-rosa-s013/index.html",
     "propiedades/loteo-la-loma-etapa-iii-s002/index.html",
     "propiedades/loteo-la-loma-etapa-iii-s003/index.html",
@@ -30,13 +31,14 @@
     "/propiedades/casa-en-parada-robles-s006/",
     "/propiedades/terreno-el-lazo-s007/",
     "/propiedades/terreno-pavon-s009/",
-    "/propiedades/terreno-en-parada-robles-s010/"
+    "/propiedades/terreno-en-parada-robles-s010/",
+    "/propiedades/terreno-zona-urbana-capilla-del-senor-s011/"
   ],
   "archivedRoutes": [
     "/propiedades-no-index/casa-casco-urbano-s005/",
-    "/propiedades-no-index/terreno-zona-urbana-capilla-del-senor-s011/",
     "/propiedades-no-index/terreno-del-viso-s012/",
     "/propiedades-no-index/lote-villa-rosa-s013/",
-    "/propiedades-no-index/casa-parque-sakura-s014/"
+    "/propiedades-no-index/casa-parque-sakura-s014/",
+    "/propiedades-no-index/locales-comerciales-rio-lujan-s015/"
   ]
 }
