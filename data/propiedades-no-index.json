@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T02:44:13.477Z",
+  "updatedAt": "2026-12-12T02:36:16.856Z",
   "rowCount": 5,
-  "contentHash": "6398b92e183fd09ac400af9a6acfe5e06b8b39114dbf7eaedef8870745e2f02e",
+  "contentHash": "03f721deb03819ecc3ac4bf79c95381fd9ab98b1365975cdf8880f874adefabc",
   "rows": [
     {
       "ID": "S005",
@@ -11,7 +11,7 @@
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa Casco Urbano",
       "Precio USD": "95.000",
-      "Precio ARS": "158.100.000",
+      "Precio ARS": "158.700.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-11T02:44:13.477Z",
+      "_archivedAt": "2026-12-12T02:36:16.856Z",
       "_archiveReason": "Vendida"
     },
     {
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-11T02:44:13.477Z",
+      "_archivedAt": "2026-12-12T02:36:16.856Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -121,7 +121,7 @@
       "Tipo de propiedad": "Lote",
       "Nombre": "Lote Villa Rosa",
       "Precio USD": "37.000",
-      "Precio ARS": "61.600.000",
+      "Precio ARS": "61.800.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",
@@ -166,7 +166,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-11T02:44:13.477Z",
+      "_archivedAt": "2026-12-12T02:36:16.856Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -176,7 +176,7 @@
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa Parque Sakura",
       "Precio USD": "249.000",
-      "Precio ARS": "414.200.000",
+      "Precio ARS": "415.800.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",
@@ -221,7 +221,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-11T02:44:13.477Z",
+      "_archivedAt": "2026-12-12T02:36:16.856Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -276,7 +276,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-11T02:44:13.477Z",
+      "_archivedAt": "2026-12-12T02:36:16.856Z",
       "_archiveReason": "Oculta"
     }
   ]
