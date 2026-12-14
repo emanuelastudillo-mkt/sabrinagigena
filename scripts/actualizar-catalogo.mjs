@@ -19,7 +19,7 @@ const SITE_BASE_PATH = normalizeSiteBasePath(
   process.env.SITE_BASE_PATH ?? new URL(SITE_URL).pathname
 );
 const SITE_NAME = 'Sabrina Gigena Servicios Inmobiliarios';
-const SITE_VERSION = 'V22.30';
+const SITE_VERSION = 'V22.31';
 const CONTACT_PHONE = '+54 9 2304 56-7715';
 const CONTACT_WHATSAPP = '5492304567715';
 const CONTACT_EMAIL = 'sabrinagigena.inmobiliaria@gmail.com';
@@ -1127,6 +1127,17 @@ function propertySearchText(row) {
   ].filter(Boolean).join(' ').replace(/\s+/g, ' ');
 }
 
+function mapCoordinates(row) {
+  if (!isPublicProperty(row)) return '';
+  const latitude = metaCoordinate(row, -90, 90, 'Latitud aproximada');
+  const longitude = metaCoordinate(row, -180, 180, 'Longitud aproximada');
+  if (!latitude || !longitude || latitude === '0' || longitude === '0') return '';
+
+  // El mapa sólo recibe la ubicación aproximada, redondeada a tres decimales.
+  return ' data-lat="' + Number(latitude).toFixed(3) +
+    '" data-lng="' + Number(longitude).toFixed(3) + '"';
+}
+
 function propertyCard(row) {
   const title = propertyTitle(row);
   const location = propertyLocation(row) || rowValue(row, 'Localidad');
@@ -1145,8 +1156,8 @@ function propertyCard(row) {
   return '<article class="property-card" data-property-id="' +
     escapeAttribute(propertyId(row)) +
     '" data-search="' + escapeAttribute(propertySearchText(row)) +
-    '" data-tags="' + escapeAttribute(propertyTags(row)) +
-    '"><a href="' + escapeAttribute(sitePath(propertyRoute(row))) +
+    '" data-tags="' + escapeAttribute(propertyTags(row)) + '"' + mapCoordinates(row) +
+    '><a href="' + escapeAttribute(sitePath(propertyRoute(row))) +
     '"><div class="card-media">' + imageMarkup +
     '<span class="tag">' + escapeHtml(type) + '</span>' +
     '<span class="status status-' + slugify(status) + '">' + escapeHtml(status) + '</span>' +

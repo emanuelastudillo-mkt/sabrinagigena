@@ -86,6 +86,15 @@
   }
 
   const cards=$$('.property-card[data-search]');
+  const catalogGrid=$('.home-catalog .property-grid, .catalog-section .property-grid');
+  if(catalogGrid && $('.property-card[data-lat][data-lng]',catalogGrid)){
+    const scriptUrl=new URL(document.currentScript.src);
+    const mapUrl=new URL('mapa.js',scriptUrl);
+    mapUrl.search=scriptUrl.search;
+    import(mapUrl.href)
+      .then(({setupCatalogMap})=>setupCatalogMap(catalogGrid))
+      .catch(error=>console.error('No se pudo iniciar el mapa de propiedades.',error));
+  }
   const empty=$('.empty-state');
   const count=$('.count-number');
   const input=$('[data-property-search]');
@@ -118,6 +127,7 @@
     if(count)count.textContent=shown;
     filterStatus.textContent=shown===1?'1 propiedad disponible':shown+' propiedades disponibles';
     syncChips();
+    catalogGrid?.dispatchEvent(new Event('catalog-filter'));
     if(sync)updateUrl();
   };
   if(cards.length){
@@ -143,9 +153,12 @@
     }
   }
 
-  $$('.property-card a[href]').forEach(link=>link.addEventListener('click',()=>{
-    try{sessionStorage.setItem('sgPropertyReturn',location.pathname+location.search+location.hash)}catch(_){}
-  }));
+  document.addEventListener('click',event=>{
+    const link=event.target.closest('.property-card a[href], .map-property-link');
+    if(!link)return;
+    const hash=link.classList.contains('map-property-link')?'#mapa':location.hash;
+    try{sessionStorage.setItem('sgPropertyReturn',location.pathname+location.search+hash)}catch(_){}
+  });
   const backButton=$('[data-back-button]');
   if(backButton)backButton.addEventListener('click',()=>{
     let returnUrl=''; try{returnUrl=sessionStorage.getItem('sgPropertyReturn')||''}catch(_){}

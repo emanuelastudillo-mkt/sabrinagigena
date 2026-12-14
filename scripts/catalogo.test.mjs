@@ -3,6 +3,21 @@ import { test } from 'node:test';
 import { publicDataRow, isPublicProperty, statusLabel, propertyPageHtml, propertyCard, propertyCardsMarkup, propertySchema, metaAvailability, buildArchiveState, publicRowsSorted, sitemapXml, metaCatalogEventData, metaPixelHeadMarkup } from './actualizar-catalogo.mjs';
 import { optimizeHtml } from './optimizar-web.mjs';
 const row = { ID: 'TEST01', Nombre: 'Lote de prueba', Estado: 'Disponible', 'Tipo de propiedad': 'Lote', Localidad: 'Capilla del Señor', Operación: 'Venta', 'Precio USD': '30000', 'Mostrar precio': 'Sí' };
+test('El mapa toma solo coordenadas aproximadas de las tarjetas públicas y conserva ubicaciones compartidas', () => {
+  const located = { ...row, 'Latitud aproximada': '-34,306815', 'Longitud aproximada': '-59.135.997' };
+  const cards = propertyCardsMarkup(['Disponible', 'Último disponible!', 'Reservada', 'Vendida', 'Oculta', 'Pausada']
+    .map((Estado, index) => ({ ...located, Estado, ID: 'T' + index })));
+  assert.equal((cards.match(/data-lat="-34\.307" data-lng="-59\.136"/g) || []).length, 3);
+  assert.doesNotMatch(cards, /data-property-id="T[345]"|306815|135\.997/);
+});
+test('Una ubicación ausente o inválida conserva la tarjeta y omite el marcador', () => {
+  for (const latitude of ['', 'Sin datos', '0', '91', '-34"><script>']) {
+    const card = propertyCard({ ...row, 'Latitud aproximada': latitude, 'Longitud aproximada': '-59,136' });
+    assert.match(card, /data-property-id="TEST01"/);
+    assert.doesNotMatch(card, /data-lat=|data-lng=/);
+  }
+  assert.doesNotMatch(propertyCard({ ...row, 'Latitud aproximada': '-34,307' }), /data-lat=|data-lng=/);
+});
 test('Frente y largo llegan al registro público y a fichas activas o archivadas', () => {
   const measured = { ...row, 'Frente (mts)': '31,15', 'Largo (mts)': '48.65', 'Foto 12': 'https://example.com/12.webp' };
   const published = publicDataRow(measured);
