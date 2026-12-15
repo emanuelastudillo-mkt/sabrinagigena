@@ -2,7 +2,6 @@
   "schemaVersion": 2,
   "files": [
     "propiedades-no-index/casa-casco-urbano-s005/index.html",
-    "propiedades-no-index/casa-parque-sakura-s014/index.html",
     "propiedades-no-index/locales-comerciales-rio-lujan-s015/index.html",
     "propiedades-no-index/lote-villa-rosa-s013/index.html",
     "propiedades-no-index/terreno-del-viso-s012/index.html",
@@ -32,13 +31,13 @@
     "/propiedades/terreno-el-lazo-s007/",
     "/propiedades/terreno-pavon-s009/",
     "/propiedades/terreno-en-parada-robles-s010/",
-    "/propiedades/terreno-zona-urbana-capilla-del-senor-s011/"
+    "/propiedades/terreno-zona-urbana-capilla-del-senor-s011/",
+    "/propiedades/casa-parque-sakura-s014/"
   ],
   "archivedRoutes": [
     "/propiedades-no-index/casa-casco-urbano-s005/",
     "/propiedades-no-index/terreno-del-viso-s012/",
     "/propiedades-no-index/lote-villa-rosa-s013/",
-    "/propiedades-no-index/casa-parque-sakura-s014/",
     "/propiedades-no-index/locales-comerciales-rio-lujan-s015/"
   ]
 }
