@@ -609,6 +609,12 @@
     "S013": {
       "items": [
         {
+          "file": "S013-foto-01.webp",
+          "source": "drive:1OrKG5mrOqh0vdtz6iCrD3jmIbBPS5Puj|column:IMAGEN PRINCIPAL|pipeline:watermark-v1-primary-first",
+          "inputHash": "4ee4de136fc310daceb06bb88d0164e6f4c464c3b69c4dcc3f66244112b874ba",
+          "logicalOrder": 1
+        },
+        {
           "file": "S013-foto-02.webp",
           "source": "drive:1OrKG5mrOqh0vdtz6iCrD3jmIbBPS5Puj|column:FOTO 1|pipeline:watermark-v1-primary-first",
           "inputHash": "4ee4de136fc310daceb06bb88d0164e6f4c464c3b69c4dcc3f66244112b874ba",
@@ -654,6 +660,12 @@
     },
     "S014": {
       "items": [
+        {
+          "file": "S014-foto-01.webp",
+          "source": "drive:1FeQfMGuxn5eKS2my65EkW1c2C1l7UHYw|column:IMAGEN PRINCIPAL|pipeline:watermark-v1-primary-first",
+          "inputHash": "645d8b4f5fc5a47777738d0c259aad182983e3c18b47c82d44cd109a8a979741",
+          "logicalOrder": 1
+        },
         {
           "file": "S014-foto-02.webp",
           "source": "drive:1FeQfMGuxn5eKS2my65EkW1c2C1l7UHYw|column:FOTO 1|pipeline:watermark-v1-primary-first",
