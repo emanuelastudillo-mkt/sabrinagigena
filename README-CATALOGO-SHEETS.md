@@ -22,7 +22,9 @@ La sincronización se ejecuta automáticamente una vez por día y también puede
 
 ## Estados que se publican
 
-Se publican las filas con estado **Disponible**, **Reservada**, **Último disponible** y otros estados no excluidos. Las filas **Vendida**, **Pausada** u **Oculta** dejan de aparecer en portada, catálogo, recomendaciones, sitemap y catálogo de Meta, pero no se eliminan. Se aceptan mayúsculas, minúsculas y espacios alrededor del estado.
+Se publican las filas con estado **Disponible**, **Reservada**, **Último disponible** y otros estados no excluidos. Las filas **Vendida**, **Pausada**, **Oculta** o **De baja** dejan de aparecer en portada, catálogo, mapa, recomendaciones, sitemap y catálogo de Meta. Se aceptan mayúsculas, minúsculas y espacios alrededor del estado.
+
+Usá **De baja** en la columna **Estado** cuando se retire la propiedad o la venda otra inmobiliaria. Desde la próxima sincronización, el enlace original mostrará **Fuera de publicación** y opciones disponibles, con `noindex,follow`. El motivo queda registrado como **De baja** y la ficha no anuncia una venta. Para volver a publicarla, cambiá el estado a **Disponible**.
 
 Para deslistar una propiedad sin borrar su ficha, escribí **OCULTA** en la columna **Estado**. En la siguiente sincronización, su URL original seguirá accesible, con `noindex`, el aviso **Fuera de publicación** y alternativas disponibles. No se marcará como vendida. Al volver a **Disponible**, reaparecerá en el catálogo. Deslistar no convierte la ficha en privada: quien tenga su enlace podrá seguir abriéndola.
 

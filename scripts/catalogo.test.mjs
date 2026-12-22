@@ -5,10 +5,10 @@ import { optimizeHtml } from './optimizar-web.mjs';
 const row = { ID: 'TEST01', Nombre: 'Lote de prueba', Estado: 'Disponible', 'Tipo de propiedad': 'Lote', Localidad: 'Capilla del Señor', Operación: 'Venta', 'Precio USD': '30000', 'Mostrar precio': 'Sí' };
 test('El mapa toma solo coordenadas aproximadas de las tarjetas públicas y conserva ubicaciones compartidas', () => {
   const located = { ...row, 'Latitud aproximada': '-34,306815', 'Longitud aproximada': '-59.135.997' };
-  const cards = propertyCardsMarkup(['Disponible', 'Último disponible!', 'Reservada', 'Vendida', 'Oculta', 'Pausada']
+  const cards = propertyCardsMarkup(['Disponible', 'Último disponible!', 'Reservada', 'Vendida', 'Oculta', 'Pausada', 'De baja']
     .map((Estado, index) => ({ ...located, Estado, ID: 'T' + index })));
   assert.equal((cards.match(/data-lat="-34\.307" data-lng="-59\.136"/g) || []).length, 3);
-  assert.doesNotMatch(cards, /data-property-id="T[345]"|306815|135\.997/);
+  assert.doesNotMatch(cards, /data-property-id="T[3456]"|306815|135\.997/);
 });
 test('Una ubicación ausente o inválida conserva la tarjeta y omite el marcador', () => {
   for (const latitude of ['', 'Sin datos', '0', '91', '-34"><script>']) {
@@ -61,9 +61,29 @@ test('Las protecciones de las páginas no se duplican al volver a generar', asyn
   assert.match(html, /strict-origin-when-cross-origin/);
   assert.equal(await optimizeHtml(html), html);
 });
-test('Vendida, pausada y oculta se retiran; reservada y último disponible siguen públicas', () => {
+test('Se retiran las vendidas, pausadas, ocultas y dadas de baja del catálogo', () => {
   for (const Estado of ['Disponible', 'Reservada', 'RESERVADO!', 'Último disponible!', ' último   disponible ', 'ULTIMA DISPONIBLE', 'Nuevo estado']) assert.equal(isPublicProperty({ ...row, Estado }), true, Estado);
-  for (const Estado of ['Vendida', 'VENDIDO!', ' Pausada ', 'PAUSADO', 'OCULTA', ' oculta ', 'Oculta!', 'Oculto']) assert.equal(isPublicProperty({ ...row, Estado }), false, Estado);
+  for (const Estado of ['Vendida', 'VENDIDO!', ' Pausada ', 'PAUSADO', 'OCULTA', ' oculta ', 'Oculta!', 'Oculto', 'de baja', 'DE BAJA', ' De   Baja ']) assert.equal(isPublicProperty({ ...row, Estado }), false, Estado);
+});
+
+test('De baja mantiene la URL sin atribuir una venta y permite volver a publicar', () => {
+  const withdrawn = { ...row, Estado: ' de   BAJA ' };
+  const other = { ...row, ID: 'TEST02', Nombre: 'Otro lote' };
+  const active = publicRowsSorted([withdrawn, other]);
+  assert.deepEqual(active, [other]);
+  assert.doesNotMatch(sitemapXml(active, '2026-12-22'), /test01/i);
+  assert.equal(statusLabel(withdrawn), 'De baja');
+  const archive = buildArchiveState([withdrawn, other], [row, other], { rows: [] });
+  assert.equal(archive.rowCount, 1);
+  assert.equal(archive.rows[0]._archiveReason, 'De baja');
+  const html = propertyPageHtml(archive.rows[0], active);
+  assert.match(html, /rel="canonical" href="https:\/\/sabrinagigena\.com\/propiedades\/lote-de-prueba-test01\/"/);
+  assert.match(html, /noindex,follow/);
+  assert.match(html, /<strong>Fuera de publicación<\/strong>/);
+  assert.match(html, /data-property-id="TEST02"/);
+  assert.doesNotMatch(html, /vendida|sold-notice|fbq\('track', '(?:ViewContent|Lead)'/i);
+  assert.equal(buildArchiveState([row, other], [withdrawn, other], archive).rowCount, 0);
+  assert.match(propertyCardsMarkup([row, other]), /data-property-id="TEST01"/);
 });
 
 test('Oculta sale de los listados y conserva su ficha noindex con alternativas', () => {
