@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:12:14.615Z",
+  "generatedAt": "2026-12-22T22:45:34.319Z",
   "source": "Google Sheets / Propiedades (acceso privado mediante Apps Script)",
   "spreadsheetId": "1Q58K5bHQQWj4rjAZlN9cNZ9LgbY7oj_If36COOmDnsI",
   "sheetGid": "779453685",
   "rowCount": 15,
-  "contentHash": "4112cbb55481bc9c5af5e75175d8870117ee0a2dd03a1077c385b777117e73b2",
+  "contentHash": "089b2b9d1c9b2fed21f1f60b270e9b6430956c5b9a368554c6da836f756471ed",
   "rows": [
     {
       "ID": "S001",
@@ -274,7 +274,7 @@
     },
     {
       "ID": "S006",
-      "Estado": "Disponible",
+      "Estado": "Oculta",
       "Operación": "Venta",
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa en Parada Robles",
@@ -433,7 +433,7 @@
     },
     {
       "ID": "S009",
-      "Estado": "Disponible",
+      "Estado": "Reservada",
       "Operación": "Venta",
       "Tipo de propiedad": "Terreno",
       "Nombre": "Terreno Pavon",

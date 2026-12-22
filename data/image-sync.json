@@ -53,6 +53,70 @@
         }
       ]
     },
+    "S006": {
+      "items": [
+        {
+          "file": "S006-foto-01.webp",
+          "source": "drive:1MUGi1ZjZe8GxMP2EeA2QiX2WjyTJy-ak|column:IMAGEN PRINCIPAL|pipeline:watermark-v1-primary-first",
+          "inputHash": "927ffe8af8e065160c77eea6498dfc4de07087f2b68ac600f217aab8b3e8fed5",
+          "logicalOrder": 1
+        },
+        {
+          "file": "S006-foto-02.webp",
+          "source": "drive:1XBnQAe3ZLdJe4DyCGjfnZbqW8OQyuLHK|column:FOTO 1|pipeline:watermark-v1-primary-first",
+          "inputHash": "45fee38a2b5d6a2706bcc0d327d43df87a0e32f4f9b757e601a8c7d8b26bc651",
+          "logicalOrder": 2
+        },
+        {
+          "file": "S006-foto-03.webp",
+          "source": "drive:1FuupHavZahSfe9EUUTz41feFunSkskgV|column:FOTO 2|pipeline:watermark-v1-primary-first",
+          "inputHash": "4b148c377194048d8aa284a3c39100a60a7cc091326254b2542cd054eab50599",
+          "logicalOrder": 3
+        },
+        {
+          "file": "S006-foto-04.webp",
+          "source": "drive:1OPxMigE5XagugKEW_I9hA1rforw4rAML|column:FOTO 3|pipeline:watermark-v1-primary-first",
+          "inputHash": "66ae5b12965464480a9e080a749807684eb1723ba39b67ca1b5d2a19d8dc25b8",
+          "logicalOrder": 4
+        },
+        {
+          "file": "S006-foto-05.webp",
+          "source": "drive:1eIrAbOt0XHUKfZpt0Wt4YWp_L1VG4_li|column:FOTO 4|pipeline:watermark-v1-primary-first",
+          "inputHash": "34d3d0e949f26aabe1392a5fa6f1c40dbfc81bf53eeeb2e854aea7c09c93f4bc",
+          "logicalOrder": 5
+        },
+        {
+          "file": "S006-foto-06.webp",
+          "source": "drive:1i6tZ6S7On_UxQhDrJal3nBh1DYR_1WjQ|column:FOTO 5|pipeline:watermark-v1-primary-first",
+          "inputHash": "cff520917a06f05c9f2bd6654b49cf8e7e154bccdd02d5156f2a38e823ab80ec",
+          "logicalOrder": 6
+        },
+        {
+          "file": "S006-foto-07.webp",
+          "source": "drive:1SubYpsIWdzG2QGHsb89NsWsjskF1Owmr|column:FOTO 6|pipeline:watermark-v1-primary-first",
+          "inputHash": "2d2465c7b6a53ef077e858a298871c2f549bf5273419b229b259073ae9ca8cc0",
+          "logicalOrder": 7
+        },
+        {
+          "file": "S006-foto-08.webp",
+          "source": "drive:1jrrqe8pQ1v_P7FTFUltG9CTTEa0RuuWo|column:FOTO 7|pipeline:watermark-v1-primary-first",
+          "inputHash": "95f403fd06658afa39acc8785dc5799d3186068f76fe1040bb420cd5e10baa34",
+          "logicalOrder": 8
+        },
+        {
+          "file": "S006-foto-09.webp",
+          "source": "drive:1GY2ueqzhuq__p1aGXOAWVIcHU8NduuBC|column:FOTO 8|pipeline:watermark-v1-primary-first",
+          "inputHash": "e5b924a4ba4366dfd3b2161a57f778e8ef6def365ec2a4eac6817f6fee60f5e6",
+          "logicalOrder": 9
+        },
+        {
+          "file": "S006-foto-10.webp",
+          "source": "drive:1sTwJFlVnVh0m59YqjGoxXqZsp2XPsY0f|column:FOTO 9|pipeline:watermark-v1-primary-first",
+          "inputHash": "ad9b8b2267c1669a7ec4080b7f5df75ce0ae73a21964dc61a129c38c5df4c7f9",
+          "logicalOrder": 10
+        }
+      ]
+    },
     "S012": {
       "items": []
     },
@@ -279,70 +343,6 @@
           "source": "drive:13ACiD9aHk8rAQ7vX9SzN9rZu1aC9Rw_X|column:FOTO 4|pipeline:watermark-v1-primary-first",
           "inputHash": "bede3995362f0b782abfe280ff6a2b3739579df4bad68dc27863820ff5b3da0e",
           "logicalOrder": 5
-        }
-      ]
-    },
-    "S006": {
-      "items": [
-        {
-          "file": "S006-foto-01.webp",
-          "source": "drive:1MUGi1ZjZe8GxMP2EeA2QiX2WjyTJy-ak|column:IMAGEN PRINCIPAL|pipeline:watermark-v1-primary-first",
-          "inputHash": "927ffe8af8e065160c77eea6498dfc4de07087f2b68ac600f217aab8b3e8fed5",
-          "logicalOrder": 1
-        },
-        {
-          "file": "S006-foto-02.webp",
-          "source": "drive:1XBnQAe3ZLdJe4DyCGjfnZbqW8OQyuLHK|column:FOTO 1|pipeline:watermark-v1-primary-first",
-          "inputHash": "45fee38a2b5d6a2706bcc0d327d43df87a0e32f4f9b757e601a8c7d8b26bc651",
-          "logicalOrder": 2
-        },
-        {
-          "file": "S006-foto-03.webp",
-          "source": "drive:1FuupHavZahSfe9EUUTz41feFunSkskgV|column:FOTO 2|pipeline:watermark-v1-primary-first",
-          "inputHash": "4b148c377194048d8aa284a3c39100a60a7cc091326254b2542cd054eab50599",
-          "logicalOrder": 3
-        },
-        {
-          "file": "S006-foto-04.webp",
-          "source": "drive:1OPxMigE5XagugKEW_I9hA1rforw4rAML|column:FOTO 3|pipeline:watermark-v1-primary-first",
-          "inputHash": "66ae5b12965464480a9e080a749807684eb1723ba39b67ca1b5d2a19d8dc25b8",
-          "logicalOrder": 4
-        },
-        {
-          "file": "S006-foto-05.webp",
-          "source": "drive:1eIrAbOt0XHUKfZpt0Wt4YWp_L1VG4_li|column:FOTO 4|pipeline:watermark-v1-primary-first",
-          "inputHash": "34d3d0e949f26aabe1392a5fa6f1c40dbfc81bf53eeeb2e854aea7c09c93f4bc",
-          "logicalOrder": 5
-        },
-        {
-          "file": "S006-foto-06.webp",
-          "source": "drive:1i6tZ6S7On_UxQhDrJal3nBh1DYR_1WjQ|column:FOTO 5|pipeline:watermark-v1-primary-first",
-          "inputHash": "cff520917a06f05c9f2bd6654b49cf8e7e154bccdd02d5156f2a38e823ab80ec",
-          "logicalOrder": 6
-        },
-        {
-          "file": "S006-foto-07.webp",
-          "source": "drive:1SubYpsIWdzG2QGHsb89NsWsjskF1Owmr|column:FOTO 6|pipeline:watermark-v1-primary-first",
-          "inputHash": "2d2465c7b6a53ef077e858a298871c2f549bf5273419b229b259073ae9ca8cc0",
-          "logicalOrder": 7
-        },
-        {
-          "file": "S006-foto-08.webp",
-          "source": "drive:1jrrqe8pQ1v_P7FTFUltG9CTTEa0RuuWo|column:FOTO 7|pipeline:watermark-v1-primary-first",
-          "inputHash": "95f403fd06658afa39acc8785dc5799d3186068f76fe1040bb420cd5e10baa34",
-          "logicalOrder": 8
-        },
-        {
-          "file": "S006-foto-09.webp",
-          "source": "drive:1GY2ueqzhuq__p1aGXOAWVIcHU8NduuBC|column:FOTO 8|pipeline:watermark-v1-primary-first",
-          "inputHash": "e5b924a4ba4366dfd3b2161a57f778e8ef6def365ec2a4eac6817f6fee60f5e6",
-          "logicalOrder": 9
-        },
-        {
-          "file": "S006-foto-10.webp",
-          "source": "drive:1sTwJFlVnVh0m59YqjGoxXqZsp2XPsY0f|column:FOTO 9|pipeline:watermark-v1-primary-first",
-          "inputHash": "ad9b8b2267c1669a7ec4080b7f5df75ce0ae73a21964dc61a129c38c5df4c7f9",
-          "logicalOrder": 10
         }
       ]
     },

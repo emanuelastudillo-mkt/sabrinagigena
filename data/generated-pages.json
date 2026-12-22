@@ -2,6 +2,7 @@
   "schemaVersion": 2,
   "files": [
     "propiedades-no-index/casa-casco-urbano-s005/index.html",
+    "propiedades-no-index/casa-en-parada-robles-s006/index.html",
     "propiedades-no-index/locales-comerciales-rio-lujan-1-s015/index.html",
     "propiedades-no-index/locales-comerciales-rio-lujan-2-s016/index.html",
     "propiedades-no-index/terreno-del-viso-s012/index.html",
@@ -28,7 +29,6 @@
     "/propiedades/loteo-la-loma-etapa-iii-s002/",
     "/propiedades/loteo-la-loma-etapa-iii-s003/",
     "/propiedades/terreno-lomadas-de-capilla-s004/",
-    "/propiedades/casa-en-parada-robles-s006/",
     "/propiedades/terreno-el-lazo-s007/",
     "/propiedades/terreno-pavon-s009/",
     "/propiedades/terreno-en-parada-robles-s010/",
@@ -38,6 +38,7 @@
   ],
   "archivedRoutes": [
     "/propiedades-no-index/casa-casco-urbano-s005/",
+    "/propiedades-no-index/casa-en-parada-robles-s006/",
     "/propiedades-no-index/terreno-del-viso-s012/",
     "/propiedades-no-index/locales-comerciales-rio-lujan-1-s015/",
     "/propiedades-no-index/locales-comerciales-rio-lujan-2-s016/"
