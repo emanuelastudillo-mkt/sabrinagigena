@@ -1,15 +1,19 @@
 {
   "schemaVersion": 2,
   "files": [
+    "propiedades-no-index/casa-casco-historico-capilla-del-senor-s017/index.html",
     "propiedades-no-index/casa-casco-urbano-s005/index.html",
     "propiedades-no-index/casa-en-parada-robles-s006/index.html",
+    "propiedades-no-index/casa-patrimonio-historico-capilla-del-senor-s018/index.html",
     "propiedades-no-index/locales-comerciales-rio-lujan-1-s015/index.html",
     "propiedades-no-index/locales-comerciales-rio-lujan-2-s016/index.html",
     "propiedades-no-index/terreno-del-viso-s012/index.html",
     "propiedades/casa-alpina-lagomarsino-s008/index.html",
+    "propiedades/casa-casco-historico-capilla-del-senor-s017/index.html",
     "propiedades/casa-casco-urbano-s005/index.html",
     "propiedades/casa-en-parada-robles-s006/index.html",
     "propiedades/casa-parque-sakura-s014/index.html",
+    "propiedades/casa-patrimonio-historico-capilla-del-senor-s018/index.html",
     "propiedades/casa-santa-brigida-s001/index.html",
     "propiedades/locales-comerciales-rio-lujan-1-s015/index.html",
     "propiedades/locales-comerciales-rio-lujan-2-s016/index.html",
@@ -41,6 +45,8 @@
     "/propiedades-no-index/casa-en-parada-robles-s006/",
     "/propiedades-no-index/terreno-del-viso-s012/",
     "/propiedades-no-index/locales-comerciales-rio-lujan-1-s015/",
-    "/propiedades-no-index/locales-comerciales-rio-lujan-2-s016/"
+    "/propiedades-no-index/locales-comerciales-rio-lujan-2-s016/",
+    "/propiedades-no-index/casa-casco-historico-capilla-del-senor-s017/",
+    "/propiedades-no-index/casa-patrimonio-historico-capilla-del-senor-s018/"
   ]
 }
