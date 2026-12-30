@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:24:22.053Z",
+  "updatedAt": "2026-12-30T17:08:37.117Z",
   "rowCount": 7,
-  "contentHash": "23dc1cc24ca4d16459f4c1cfcfd1ca8175e25e08911fd8593a00fe680d8204d7",
+  "contentHash": "65719991d81e0d1a7da4ed160e7332557e1b927f18153fa41f50ad504093be2a",
   "rows": [
     {
       "ID": "S005",
@@ -11,7 +11,7 @@
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa Casco Urbano",
       "Precio USD": "95.000",
-      "Precio ARS": "158.300.000",
+      "Precio ARS": "158.200.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "Vendida"
     },
     {
@@ -66,7 +66,7 @@
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa en Parada Robles",
       "Precio USD": "72.500",
-      "Precio ARS": "120.800.000",
+      "Precio ARS": "120.700.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "Sí",
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "De baja"
     },
     {
@@ -219,7 +219,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -274,7 +274,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -329,7 +329,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -384,7 +384,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-29T17:24:22.053Z",
+      "_archivedAt": "2026-12-30T17:08:37.117Z",
       "_archiveReason": "Oculta"
     }
   ]
