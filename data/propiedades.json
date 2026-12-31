@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:01:57.084Z",
+  "generatedAt": "2026-12-31T17:20:48.780Z",
   "source": "Google Sheets / Propiedades (acceso privado mediante Apps Script)",
   "spreadsheetId": "1Q58K5bHQQWj4rjAZlN9cNZ9LgbY7oj_If36COOmDnsI",
   "sheetGid": "779453685",
   "rowCount": 17,
-  "contentHash": "f4d1896bdaeeaebf46d83ad65412daf9c1787add01c7c2fd471670f737f55b5c",
+  "contentHash": "ec3b4706d7188628f6297fbd49564575a4fa7e0909ba81b7f857fc407477db00",
   "rows": [
     {
       "ID": "S001",
@@ -14,7 +14,7 @@
       "Tipo de propiedad": "Casa",
       "Nombre": "Casa Santa Brigida",
       "Precio USD": "115.000",
-      "Precio ARS": "191.400.000",
+      "Precio ARS": "191.500.000",
       "Mostrar precio": "Sí",
       "Moneda principal": "USD",
       "Apta para Crédito Hipotecario": "No",

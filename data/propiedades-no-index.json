@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:01:57.075Z",
+  "updatedAt": "2026-12-31T17:20:48.771Z",
   "rowCount": 7,
-  "contentHash": "4d0426eabea41c2a26f1127e0b1b478547d99628b572d34ef33b16cb16d24449",
+  "contentHash": "c819dd5e1b297a397c2c7f0c2f7fc8a196380692a679ef0a8c94b7157be5c55b",
   "rows": [
     {
       "ID": "S005",
@@ -56,7 +56,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "Vendida"
     },
     {
@@ -111,7 +111,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "De baja"
     },
     {
@@ -219,7 +219,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -274,7 +274,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -329,7 +329,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "Oculta"
     },
     {
@@ -384,7 +384,7 @@
       "Foto 10": "",
       "Foto 11": "",
       "Foto 12": "",
-      "_archivedAt": "2026-12-31T00:01:57.075Z",
+      "_archivedAt": "2026-12-31T17:20:48.771Z",
       "_archiveReason": "Oculta"
     }
   ]
