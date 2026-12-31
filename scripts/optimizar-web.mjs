@@ -3,11 +3,11 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
-import { publicDataRow } from './actualizar-catalogo.mjs';
+import { footerCredits, publicDataRow } from './actualizar-catalogo.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const site = 'https://sabrinagigena.com';
-const version = '22.32';
+const version = '22.33';
 const policy = "base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests";
 const metadata = new Map();
 const thumbnails = new Map();
@@ -84,6 +84,8 @@ export async function optimizeHtml(html) {
     html = html.replace(match[0], tag);
   }
   return html
+    // La portada, el catálogo y privacidad conservan su propio HTML de navegación.
+    .replace(/<div class="copyright">.*?<\/div>(?=\s*<\/div>\s*<\/footer>)/gs, footerCredits)
     .replace(/(\/assets\/(?:js\/main\.js|css\/site\.css))(?:\?[^"']*)?(?=["'])/g, '$1?v=' + version)
     .replace(/Versión V22\.\d+(?:\.\d+)?/g, 'Versión V' + version);
 }

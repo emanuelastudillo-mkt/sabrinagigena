@@ -61,6 +61,20 @@ test('Las protecciones de las páginas no se duplican al volver a generar', asyn
   assert.match(html, /strict-origin-when-cross-origin/);
   assert.equal(await optimizeHtml(html), html);
 });
+test('El crédito web se conserva una sola vez al regenerar páginas y fichas', async () => {
+  const page = '<footer class="footer"><div class="container"><div class="copyright">© Sabrina Gigena</div></div></footer>';
+  const pages = [page, ...['Disponible', 'Vendida', 'De baja'].map(Estado => propertyPageHtml({ ...row, Estado }))];
+  for (const html of pages) {
+    const optimized = await optimizeHtml(html);
+    const repeated = await optimizeHtml(optimized);
+    assert.equal((repeated.match(/href="https:\/\/emanuelmkt\.com\.ar\/"/g) || []).length, 1);
+    const footer = repeated.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] || '';
+    assert.match(footer, /© \d{4} Sabrina Gigena Servicios Inmobiliarios/);
+    assert.match(footer, /Diseño, desarrollo y gestión web <a [^>]*target="_blank" rel="noopener"[^>]*>.*?Emanuel Astudillo/);
+  }
+  assert.doesNotMatch(await optimizeHtml('<main>Sin pie</main>'), /emanuelmkt/);
+});
+
 test('Se retiran las vendidas, pausadas, ocultas y dadas de baja del catálogo', () => {
   for (const Estado of ['Disponible', 'Reservada', 'RESERVADO!', 'Último disponible!', ' último   disponible ', 'ULTIMA DISPONIBLE', 'Nuevo estado']) assert.equal(isPublicProperty({ ...row, Estado }), true, Estado);
   for (const Estado of ['Vendida', 'VENDIDO!', ' Pausada ', 'PAUSADO', 'OCULTA', ' oculta ', 'Oculta!', 'Oculto', 'de baja', 'DE BAJA', ' De   Baja ']) assert.equal(isPublicProperty({ ...row, Estado }), false, Estado);

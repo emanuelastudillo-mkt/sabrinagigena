@@ -19,7 +19,7 @@ const SITE_BASE_PATH = normalizeSiteBasePath(
   process.env.SITE_BASE_PATH ?? new URL(SITE_URL).pathname
 );
 const SITE_NAME = 'Sabrina Gigena Servicios Inmobiliarios';
-const SITE_VERSION = 'V22.32';
+const SITE_VERSION = 'V22.33';
 const CONTACT_PHONE = '+54 9 2304 56-7715';
 const CONTACT_WHATSAPP = '5492304567715';
 const CONTACT_EMAIL = 'sabrinagigena.inmobiliaria@gmail.com';
@@ -1775,6 +1775,16 @@ function siteHeader() {
     headerExternalLinksMarkup() + '</nav></div></header>';
 }
 
+export function footerCredits() {
+  return '<div class="copyright"><span>© 2026 ' + SITE_NAME + '. <span class="site-version">· Versión ' +
+    SITE_VERSION + '</span></span>' +
+    '<span class="site-credit">Diseño, desarrollo y gestión web ' +
+    '<a href="https://emanuelmkt.com.ar/" target="_blank" rel="noopener" aria-label="Emanuel Astudillo (abre en otra pestaña)">' +
+    '<span class="credit-mark" aria-hidden="true">e<span>.</span></span>Emanuel Astudillo' +
+    '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M4 4h8v8"/></svg>' +
+    '</a></span></div>';
+}
+
 function siteFooter() {
   return '<footer class="footer"><div class="container"><div class="footer-grid"><div>' +
     '<a class="brand footer-brand" href="' + sitePath('/') + '"><span class="brand-mark"><img src="' +
@@ -1790,8 +1800,7 @@ function siteFooter() {
     footerExternalLinksMarkup() +
     '<a href="https://www.instagram.com/sabrina_gigena_inmobiliaria/" target="_blank" rel="noopener noreferrer">Instagram</a>' +
     '<a href="https://www.facebook.com/profile.php?id=61579988094625" target="_blank" rel="noopener noreferrer">Facebook</a>' +
-    '</div></div></div><div class="copyright">© 2026 ' + SITE_NAME + '. · Versión ' +
-    SITE_VERSION + '</div></div></footer>';
+    '</div></div></div>' + footerCredits() + '</div></footer>';
 }
 
 function truncateSeoText(value, maxLength = 158) {
